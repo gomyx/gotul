@@ -1,0 +1,12 @@
+{
+  "name": "demo",
+  "dependencies": {
+    "express": "^4.19.2",
+    "lodash": "*",
+    "chalk": "latest",
+    "zod": ">=3.0.0"
+  },
+  "devDependencies": {
+    "tooling": "github:acme/tooling#main"
+  }
+}
